@@ -1,2 +1,2 @@
 Official wiki:
-https://background-npcs.itpony.ru/wiki
+https://shark-vil.github.io/background-citizens
